@@ -1,0 +1,19 @@
+{
+  "name": "@agentrep/demo",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "@agentrep/sdk": "workspace:*",
+    "@stellar/mpp": "^0.4.0",
+    "@stellar/stellar-sdk": "^15.0.1",
+    "dotenv": "^16.4.7",
+    "mppx": "^0.5.12",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.1",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  }
+}
