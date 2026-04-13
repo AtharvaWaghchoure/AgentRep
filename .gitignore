@@ -1,0 +1,14 @@
+node_modules/
+dist/
+target/
+.env
+*.wasm
+!scripts/*.sh
+
+# Logs
+*.log
+.pnpm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db

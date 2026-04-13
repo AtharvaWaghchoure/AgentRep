@@ -1,0 +1,22 @@
+{
+  "name": "agentrep",
+  "private": true,
+  "scripts": {
+    "build": "pnpm -r build",
+    "build:contracts": "bash scripts/deploy.sh",
+    "demo:seed": "pnpm exec tsx demo/seed.ts",
+    "demo:full": "pnpm exec tsx demo/demoFull.ts",
+    "demo:good-api": "pnpm exec tsx demo/goodAPI.ts",
+    "demo:scammer-api": "pnpm exec tsx demo/scammerAPI.ts",
+    "test": "pnpm -r test"
+  },
+  "dependencies": {
+    "@agentrep/sdk": "workspace:*",
+    "@stellar/stellar-sdk": "^15.0.1",
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  }
+}
